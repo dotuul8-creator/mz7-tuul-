@@ -1,0 +1,12 @@
+@font-face{font-family:NunitoL;src:url(../fonts/Nunito.ttf) format("truetype");font-weight:200 1000}
+body{margin:0;background:#f4f7fc;color:#0f1b33;font:15px/1.55 Nunito,NunitoL,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:28px 26px 60px;background:#fff;min-height:100vh;box-shadow:0 0 40px rgba(15,40,90,.08)}
+h1,h2,h3,h4{color:#0b3a8a;line-height:1.25}
+p{margin:.35em 0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+td,th{border:1px solid #c9d6ee;padding:6px 8px;vertical-align:top}
+th,thead td{background:#e8f0ff}
+tr:nth-child(even) td{background:#fafcff}
+img{max-width:100%;height:auto}
+ul,ol{padding-left:1.4em}
+@media print{body{background:#fff}main{box-shadow:none;padding:0;max-width:none}table{font-size:11pt}}
